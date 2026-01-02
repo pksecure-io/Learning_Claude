@@ -1,0 +1,30 @@
+<%- include("../../partials/head", { pageTitle, metaDescription }) %>
+<%- include("../../partials/header") %>
+
+<main class="container stack">
+  <section class="page-head">
+    <div class="row between gap wrap">
+      <div>
+        <h1><%= post.title %></h1>
+        <% if (post.description) { %>
+          <p class="muted"><%= post.description %></p>
+        <% } %>
+      </div>
+      <% if (post.date) { %>
+        <div class="muted"><%= post.date %></div>
+      <% } %>
+    </div>
+    <div class="row gap">
+      <a class="btn btn-ghost" href="/blog">← Back to Blog</a>
+    </div>
+  </section>
+
+  <article class="prose card">
+    <%- post.html %>
+  </article>
+</main>
+
+<%- include("../../partials/footer") %>
+<%- include("../../partials/foot") %>
+
+

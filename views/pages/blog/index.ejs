@@ -1,0 +1,39 @@
+<%- include("../../partials/head", { pageTitle, metaDescription }) %>
+<%- include("../../partials/header") %>
+
+<main class="container stack">
+  <section class="page-head">
+    <h1>Blog</h1>
+    <p class="muted">Short notes on AI agents, coding habits, and building Shinobi.</p>
+  </section>
+
+  <section class="stack">
+    <% if (!posts || posts.length === 0) { %>
+      <div class="card">
+        <p>No posts yet. Add markdown files in <code>content/blog/</code>.</p>
+      </div>
+    <% } %>
+
+    <% (posts || []).forEach((post) => { %>
+      <article class="card">
+        <div class="row between gap wrap">
+          <h2 class="h3">
+            <a href="/blog/<%= post.slug %>"><%= post.title %></a>
+          </h2>
+          <% if (post.date) { %>
+            <div class="muted"><%= post.date %></div>
+          <% } %>
+        </div>
+        <p class="muted"><%= post.excerpt %></p>
+        <div class="row gap">
+          <a class="btn btn-secondary" href="/blog/<%= post.slug %>">Read</a>
+        </div>
+      </article>
+    <% }) %>
+  </section>
+</main>
+
+<%- include("../../partials/footer") %>
+<%- include("../../partials/foot") %>
+
+

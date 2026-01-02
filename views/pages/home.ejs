@@ -1,0 +1,33 @@
+<%- include("../partials/head", { pageTitle, metaDescription }) %>
+<%- include("../partials/header") %>
+
+<main class="container">
+  <section class="hero">
+    <div class="hero-content">
+      <h1 class="hero-title">Shinobi</h1>
+      <p class="hero-subtitle">
+        A small Node.js site for practicing <strong>AI agent workflows</strong>, building clean UI components,
+        and writing blog posts as you learn.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="/blog">Visit Blog</a>
+        <a class="btn btn-secondary" href="/components">Preview Components</a>
+      </div>
+
+      <div class="card callout">
+        <h2 class="h3">How to use this site</h2>
+        <ul class="list">
+          <li>Write posts in <code>content/blog/*.md</code></li>
+          <li>Experiment with UI patterns on <a href="/components">Components</a></li>
+          <li>Use logs in <code>logs/</code> to learn what “good observability” looks like</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<%- include("../partials/footer") %>
+<%- include("../partials/foot") %>
+
+

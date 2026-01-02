@@ -1,0 +1,91 @@
+<%- include("../partials/head", { pageTitle, metaDescription }) %>
+<%- include("../partials/header") %>
+
+<main class="container stack">
+  <section class="page-head">
+    <h1>Components Preview</h1>
+    <p class="muted">
+      This page is a playground for typography, themes, interactive components, and layout patterns.
+    </p>
+  </section>
+
+  <section class="grid">
+    <article class="card">
+      <h2 class="h3">Typography</h2>
+      <p>
+        Use a small type scale and consistent spacing. Prefer readable defaults: ~16–18px body size, comfortable line-height,
+        and clear heading hierarchy.
+      </p>
+      <div class="typography-sample">
+        <h1 class="sample-h1">H1 Heading</h1>
+        <h2 class="sample-h2">H2 Heading</h2>
+        <h3 class="sample-h3">H3 Heading</h3>
+        <p>
+          Body text with <a href="#">a link</a>, <strong>strong emphasis</strong>, and <code>inline code</code>.
+        </p>
+      </div>
+    </article>
+
+    <article class="card">
+      <h2 class="h3">Themes (Light/Dark)</h2>
+      <p>
+        Shinobi uses CSS variables and a <code>data-theme</code> attribute on <code>&lt;html&gt;</code>.
+        Theme choice is stored in a cookie.
+      </p>
+      <div class="row gap">
+        <button class="btn btn-secondary" type="button" data-set-theme="light">Force Light</button>
+        <button class="btn btn-secondary" type="button" data-set-theme="dark">Force Dark</button>
+      </div>
+    </article>
+
+    <article class="card">
+      <h2 class="h3">Buttons</h2>
+      <p class="muted">Keep a clear hierarchy: primary, secondary, and ghost.</p>
+      <div class="row gap wrap">
+        <button class="btn btn-primary" type="button">Primary</button>
+        <button class="btn btn-secondary" type="button">Secondary</button>
+        <button class="btn btn-ghost" type="button">Ghost</button>
+        <button class="btn btn-danger" type="button">Danger</button>
+      </div>
+    </article>
+
+    <article class="card">
+      <h2 class="h3">Interactive Components</h2>
+      <p>
+        A basic accordion is a good starting point for accessible interaction patterns.
+      </p>
+      <details class="accordion">
+        <summary>What should I practice with AI agents?</summary>
+        <div class="accordion-body">
+          <ul class="list">
+            <li>Turn requirements into small tasks</li>
+            <li>Write tests or verification steps</li>
+            <li>Instrument logs for security + behavior</li>
+          </ul>
+        </div>
+      </details>
+      <details class="accordion">
+        <summary>What’s next for Shinobi?</summary>
+        <div class="accordion-body">
+          Add tags/categories, search, and a small admin workflow (with auth) for publishing posts.
+        </div>
+      </details>
+    </article>
+  </section>
+
+  <section class="card">
+    <h2 class="h3">Design checklist</h2>
+    <ul class="list">
+      <li>Consistent spacing tokens</li>
+      <li>Clear focus states (keyboard)</li>
+      <li>High contrast in both themes</li>
+      <li>Sanitize any user-provided content</li>
+      <li>Log security events (rate limits, invalid input)</li>
+    </ul>
+  </section>
+</main>
+
+<%- include("../partials/footer") %>
+<%- include("../partials/foot") %>
+
+
